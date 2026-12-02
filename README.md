@@ -69,8 +69,7 @@ $${\color{#fdaa3a} Person  }$$
        $${\color{#f96e3d} ★ }$$
     $${\color{#fdaa3a} Second Strawpage⠀— }$$ https://americandiner.straw.page
     <br>
-       $${\color{#f96e3d} ★ }$$
-    $${\color{#fdaa3a} Pronouns.cc⠀— }$$ https://pronouns.cc/@usofamerica
+
 
   </details>
 

@@ -8,11 +8,11 @@
   </thead>
   <tbody>
     <tr>
-      <td><img align="center"<img width="540" height="702" alt="image" src="https://64.media.tumblr.com/011818c9f63ba4cf2ff46af69ee9e273/10830983c5779d1b-d2/s1280x1920/d4b202a8babceebd87cd917f338314f62d74cf0d.pnj" /
+      <td><img align="center"<img width="340" height="422" alt="image" src="https://64.media.tumblr.com/011818c9f63ba4cf2ff46af69ee9e273/10830983c5779d1b-d2/s1280x1920/d4b202a8babceebd87cd917f338314f62d74cf0d.pnj" /
 "></td>
       <td>
       <p align="center">
-<img width="543" height="64" alt="image" src="https://64.media.tumblr.com/801a08572c67f2510c1770886aa6ca16/24a1316a9dd0c2cc-ee/s640x960/2d7c50d8c9f7d6787a3f70c614c694eebb7589eb.pnj" />
+<img width="300" height="130" alt="image" src="https://64.media.tumblr.com/a39fcb5b71a67a544f3b4ca5ecd479bd/10830983c5779d1b-90/s2048x3072/a5c0f2a77adafd53d8bc89ef8bd4301b1090e0f4.pnj" />
             <br>
       $${\color{#f96e3d}Don't  }$$
 ${\color{#fdaa3a}considerㅤ}$
